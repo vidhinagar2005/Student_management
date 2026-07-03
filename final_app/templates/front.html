@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+{% extends "nav.html" %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>front page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+    {% block content %}
+    <style>
+        .card:hover{
+            background-color: rgb(218, 107, 125);
+            opacity: 0.8;
+            cursor: pointer;
+            color: white;
+        }
+        /* .btn:hover{
+            background-color: aqua;
+            color: red;
+            cursor: pointer;
+        } */
+        body{
+            background: linear-gradient(to right, grey, pink);
+        }
+    </style>
+</head>
+
+
+
+<body style="background: linear-gradient(to right, grey, pink);">
+
+    {% comment %} <div style="background-color: grey;" class="d-flex justify-content-around">
+       <div style="border: 3px; border-radius: 5px;"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS997DfWu512sj60ZAAOvSQcMa1FhIlYOdFbg&s" alt="" height="90px" srcset="" style="border-radius: 2px solid black;"> </div>
+       <div><h3 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; padding: 20px;">Student Management System</h3></div>
+       <button class="btn">Login/Register</button>
+    </div>
+   <div class="d-flex justify-content-around" >
+    <div class="btn">Home</div>
+    <div>About us</div>
+    <div>contact us</div>
+   </div> {% endcomment %}
+
+
+   
+   <div class="d-flex justify-content-around">
+    <div class="card" style="margin: 20px; padding: 30px; border: 2px solid black;"><a href="total_student" style="font-family: Verdana, Geneva, Tahoma, sans-serif; text-decoration: none; color: black;" >Total Student <div style="text-align: center;">{{total_student}}</div></a></div>
+    <div class="card" style="margin: 20px; padding: 30px; border: 2px solid black;"><a href="show_fees/" style="font-family: Verdana, Geneva, Tahoma, sans-serif; text-decoration: none; color: black;">Fees{{fees}}</a></div>
+    <div class="card" style="margin: 20px; padding: 30px; border: 2px solid black;"><a href="" style="font-family: Verdana, Geneva, Tahoma, sans-serif;color: black; text-decoration: none;">Pending Fees{{pending_fees}}</a></div>
+    <div class="card" style="margin: 20px; padding: 30px; border: 2px solid black;"><a href="" style="font-family: Verdana, Geneva, Tahoma, sans-serif; text-decoration: none; color: black;">Recent Student</a></div>
+    <div class="card" style="margin: 20px; padding: 30px; border: 2px solid black;"><a href="" style="font-family: Verdana, Geneva, Tahoma, sans-serif; color: black; text-decoration: none;">Recent Fees</a></div>
+   </div>
+   {% endblock %}
+</body>
+</html>

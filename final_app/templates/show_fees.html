@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+{% extends "nav.html" %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Fees</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+    {% block content %}
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+
+        }
+
+        body{
+            background: linear-gradient(to right , grey, pink);
+        }
+        table{
+            width: 90%;
+            border-collapse: collapse;
+            border: 0.5px solid black;
+            margin: auto;
+            margin-top: 2%;
+            border-radius: 15px;
+            border-spacing: 0;
+            overflow: hidden;
+            box-shadow:  0  0 15px 15px rgba(128, 128, 128, 0.267);
+            background-color: white;
+        
+        }
+        
+
+        thead{
+            background: grey;
+            color: white;
+            border-bottom: 1px solid  black;
+        }
+
+        th,td{
+            padding: 12px 15px;
+            text-align: center;
+        }
+
+        th{
+            font-size: 16px;
+            letter-spacing: 0.5px;
+        }
+
+        tbody tr{
+            border-bottom: 1px solid #555;
+            transition: 0.3s
+        }
+
+        tbody tr:hover{
+            background-color: #f5f5;
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+        <button class="btn" style="background-color: #555;"><a href="/fees/ ">Add Fees</a></button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Student Name</th>
+                <th>Image</th>
+                <th>Amount</th>
+                <th>Payment date</th>
+                
+                <th>Payment method</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% for fees in fees %}
+            
+            
+            <tr>
+                <td>
+                    {{fees.student}}
+                </td>
+                <td>
+                    {{fees.student}}
+                </td>
+                
+                <td>
+                    {{fees.amount}}
+                </td>
+                <td>
+                    {{fees.payment_date}}
+                </td>
+                <td>
+                    {{fees.payment_method}}
+                </td>
+            </tr>
+
+            {% endfor %}
+        </tbody>
+    </table>
+    {% for fee in fees %}
+        {{fee.amount}}
+    {% endfor %}
+
+    {% endblock content %}
+</body>
+</html>
