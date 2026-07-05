@@ -44,7 +44,7 @@ def add_student(req):
         print('Image',image)
         messages.success(req,'Student add successfully')
 
-        return redirect('/')
+        return redirect('/total_student/')
     
     
     return render(req,'add_student.html',context)
@@ -96,7 +96,7 @@ def add_fees(req):
 def delete_student(req,id):
     student = get_object_or_404(Student,id=id)
     student.delete()
-    return redirect('/')
+    return redirect('/total_student/')
 
 def register(req):
     if req.method=='POST':
