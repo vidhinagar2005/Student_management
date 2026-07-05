@@ -60,7 +60,7 @@ def edit(req,id):
             students.image = req.FILES.get('image')
 
         students.save()
-        return redirect('/')
+        return redirect('/total_student/')
     
     return render(req,'edit.html',{'students':students})
 
